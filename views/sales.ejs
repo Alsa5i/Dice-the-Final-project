@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sales</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Sales Management</h1>
+
+    <form action="/sales" method="POST">
+
+        <label>Barcode Search</label>
+        <input type="text" name="barcode" placeholder="Enter barcode">
+
+        <br><br>
+        <div class="form-card">
+            <label>Product</label>
+            <select name="productId">
+                <% products.forEach(function(product) { %>
+                    <option value="<%= product.id %>">
+                        <%= product.name %> - Stock: <%= product.quantity %>
+                    </option>
+            <% }) %>
+        </select>
+
+        <br><br>
+
+        <label>Quantity Sold</label>
+        <input type="number" name="quantitySold">
+
+            <br><br>
+        </div>
+
+        <button type="submit">Complete Sale</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Procurement Report</title>
+</head>
+<body>
+
+    <h1>Procurement Report</h1>
+    <a href="/procurement-report/pdf">Download PDF Procurement Report</a>
+
+<br><br>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Product</th>
+            <th>Supplier</th>
+            <th>Quantity Received</th>
+            <th>Cost Price</th>
+            <th>Date Received</th>
+            <th>Branch</th>
+        </tr>
+
+        <% procurements.forEach(function(item) { %>
+            <tr>
+                <td><%= item.id %></td>
+                <td><%= item.product_name %></td>
+                <td><%= item.supplier_name %></td>
+                <td><%= item.quantity_received %></td>
+                <td><%= item.cost_price %></td>
+                <td><%= item.date_received %></td>
+                <td><%= item.branch %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

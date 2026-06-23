@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audit Logs</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Audit Logs</h1>
+<a href="/audit-logs/pdf">Download PDF Audit Logs</a>
+
+<br><br>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Action</th>
+            <th>Details</th>
+            <th>User Role</th>
+            <th>Date</th>
+        </tr>
+
+        <% logs.forEach(function(log) { %>
+            <tr>
+                <td><%= log.id %></td>
+                <td><%= log.action %></td>
+                <td><%= log.details %></td>
+                <td><%= log.user_role %></td>
+                <td><%= log.date %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

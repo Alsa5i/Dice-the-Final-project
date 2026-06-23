@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>CSRMS</h2>
+
+        <a href="/manager-dashboard">Dashboard</a>
+        <a href="/categories">Categories</a>
+        <a href="/products">Products</a>
+        <a href="/procurements">Procurement</a>
+        <a href="/inventory">Inventory</a>
+        <a href="/inventory-adjustment">Stock Adjustment</a>
+        <a href="/sales-report">Sales Report</a>
+        <a href="/procurement-report">Procurement Report</a>
+        <a href="/inventory-report">Inventory Report</a>
+        <a href="/cashier-balancing">Cashier Balancing</a>
+        <a href="/audit-logs">Audit Logs</a>
+        <a href="/logout">Logout</a>
+    </aside>
+
+    <main class="main-content">
+        <div class="topbar">
+            <h1>Manager Dashboard</h1>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="stat-box">
+                <h3>Total Products</h3>
+                <p><%= totalProducts %></p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Total Categories</h3>
+                <p><%= totalCategories %></p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Total Sales</h3>
+                <p><%= totalSales %></p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Low Stock</h3>
+                <p><%= lowStockProducts %></p>
+            </div>
+
+            <div class="stat-box">
+                <h3>Out of Stock</h3>
+                <p><%= outOfStockProducts %></p>
+            </div>
+        </div>
+    </main>
+
+</div>
+
+</body>
+</html>

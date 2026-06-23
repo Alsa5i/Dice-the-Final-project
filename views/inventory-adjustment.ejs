@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Adjustment</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Inventory Adjustment</h1>
+
+    <form action="/inventory-adjustment" method="POST">
+        <label>Product</label>
+        <select name="productId">
+            <% products.forEach(function(product) { %>
+                <option value="<%= product.id %>">
+                    <%= product.name %> - Current Stock: <%= product.quantity %>
+                </option>
+            <% }) %>
+        </select>
+
+        <br><br>
+
+        <label>Adjustment Quantity</label>
+        <input type="number" name="adjustmentQuantity">
+
+        <p>Use positive number to increase stock, for example: 5</p>
+        <p>Use negative number to reduce stock, for example: -10</p>
+
+        <label>Reason</label>
+        <input type="text" name="reason">
+
+        <br><br>
+
+        <button type="submit">Save Adjustment</button>
+    </form>
+
+</body>
+</html>

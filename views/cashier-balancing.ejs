@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cashier Balancing</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Cashier Balancing</h1>
+
+    <p>Total Sales: <%= totalSales %></p>
+
+    <form action="/cashier-balancing" method="POST">
+        <label>Cashier Name</label>
+        <input type="text" name="cashierName">
+
+        <br><br>
+
+        <input type="hidden" name="totalSales" value="<%= totalSales %>">
+
+        <label>Cash Collected</label>
+        <input type="number" name="cashCollected">
+
+        <br><br>
+
+        <button type="submit">Approve Daily Closing</button>
+    </form>
+
+</body>
+</html>

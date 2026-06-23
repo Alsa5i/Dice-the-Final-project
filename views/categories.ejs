@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Categories</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="page-title">
+        <h1>Category Management</h1>
+    </div>
+
+    <div class="form-card">
+        <form action="/categories" method="POST">
+            <label>Category Name</label>
+            <input type="text" name="name">
+
+        <br><br>
+
+        <label>Description</label>
+        <input type="text" name="description">
+
+        <br><br>
+
+            <button type="submit">Add Category</button>
+        </form>
+    </div>
+
+    <hr>
+
+    <h2>Category List</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        <% categories.forEach(function(category) { %>
+            <tr>
+                <td><%= category.id %></td>
+                <td><%= category.name %></td>
+                <td><%= category.description %></td>
+                <td><%= category.status %></td>
+                <td>
+                    <a href="/categories/edit/<%= category.id %>">Edit</a>
+
+                    <a href="/categories/delete/<%= category.id %>">Delete</a>
+                </td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

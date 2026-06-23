@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cashier Balancing Report</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Cashier Balancing Report</h1>
+    <a href="/cashier-balancing-report/pdf">Download PDF Cashier Balancing Report</a>
+
+<br><br>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Cashier</th>
+            <th>Total Sales</th>
+            <th>Cash Collected</th>
+            <th>Variance</th>
+            <th>Date</th>
+        </tr>
+
+        <% balances.forEach(function(balance) { %>
+            <tr>
+                <td><%= balance.id %></td>
+                <td><%= balance.cashier_name %></td>
+                <td><%= balance.total_sales %></td>
+                <td><%= balance.cash_collected %></td>
+                <td><%= balance.variance %></td>
+                <td><%= balance.date %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

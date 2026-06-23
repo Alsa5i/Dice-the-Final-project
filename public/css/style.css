@@ -1,0 +1,250 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fb;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+}
+
+/* Headings */
+h1, h2 {
+    color: rgb(240, 125, 44);
+}
+
+/* Cards */
+form,
+table,
+.summary-card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Links / Buttons */
+a {
+    display: inline-block;
+    background: rgb(240, 125, 44);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: rgb(210, 100, 20);
+}
+
+/* Inputs */
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Buttons */
+button {
+    background: rgb(240, 125, 44);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: rgb(210, 100, 20);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: rgb(240, 125, 44);
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Dashboard Statistics */
+.stat-box {
+    background: white;
+    border-left: 5px solid rgb(240, 125, 44);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.dashboard-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    flex: 1;
+    min-width: 220px;
+    background: white;
+    border-left: 6px solid rgb(240, 125, 44);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.stat-box h3 {
+    margin: 0;
+    color: rgb(240, 125, 44);
+}
+
+.stat-box p {
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu-grid a {
+    min-width: 220px;
+    text-align: center;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #222;
+    padding: 25px;
+}
+
+.sidebar h2 {
+    color: rgb(240, 125, 44);
+    margin-bottom: 25px;
+}
+
+.sidebar a {
+    display: block;
+    background: transparent;
+    color: white;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: rgb(240, 125, 44);
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+.topbar {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.topbar h1 {
+    margin: 0;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    background: linear-gradient(135deg, rgb(240, 125, 44), #222);
+}
+
+.login-card {
+    width: 380px;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-card h1 {
+    margin-bottom: 5px;
+    color: rgb(240, 125, 44);
+}
+
+.login-card p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.login-card form {
+    box-shadow: none;
+    padding: 0;
+}
+
+.login-card label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+.login-card input {
+    margin-bottom: 15px;
+}
+
+.small-link {
+    background: transparent;
+    color: rgb(240, 125, 44);
+    padding: 0;
+    margin-top: 15px;
+}
+
+.small-link:hover {
+    background: transparent;
+    color: rgb(210, 100, 20);
+}
+
+.page-title {
+    background: white;
+    padding: 18px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.form-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.table-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}

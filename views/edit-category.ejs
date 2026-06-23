@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Category</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Edit Category</h1>
+
+    <form action="/categories/edit/<%= category.id %>" method="POST">
+        <label>Category Name</label>
+        <input type="text" name="name" value="<%= category.name %>">
+
+        <br><br>
+
+        <label>Description</label>
+        <input type="text" name="description" value="<%= category.description %>">
+
+        <br><br>
+
+        <button type="submit">Update Category</button>
+    </form>
+
+</body>
+</html>

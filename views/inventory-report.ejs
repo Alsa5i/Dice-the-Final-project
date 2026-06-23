@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Report</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Inventory Report</h1>
+<a href="/inventory-report/pdf">Download PDF Inventory Report</a>
+
+<br><br>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Category</th>
+            <th>Product</th>
+            <th>Current Stock</th>
+            <th>Reorder Level</th>
+            <th>Status</th>
+        </tr>
+
+        <% products.forEach(function(product) { %>
+            <tr>
+                <td><%= product.id %></td>
+                <td><%= product.category_name %></td>
+                <td><%= product.name %></td>
+                <td><%= product.quantity %></td>
+                <td><%= product.reorder_level %></td>
+                <td><%= product.status %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

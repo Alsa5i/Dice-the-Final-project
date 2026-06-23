@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="page-title">
+    
+    <h1>Product Management</h1>
+</div>
+
+    <form action="/products" method="POST">
+        <label>Category</label>
+        <select name="categoryId">
+            <% categories.forEach(function(category) { %>
+                <option value="<%= category.id %>"><%= category.name %></option>
+            <% }) %>
+        </select>
+
+        <br><br>
+
+        <label>Product Name</label>
+        <input type="text" name="name">
+
+        <br><br>
+
+        <label>Cost Price</label>
+        <input type="number" name="costPrice">
+
+        <br><br>
+
+        <label>Selling Price</label>
+        <input type="number" name="sellingPrice">
+
+        <br><br>
+
+        <label>Reorder Level</label>
+        <input type="number" name="reorderLevel">
+
+        <br><br>
+        <label>Barcode</label>
+        <input type="text" name="barcode">
+
+
+
+        <br><br>
+
+        <button type="submit">Add Product</button>
+    </form>
+
+    <hr>
+
+    <h2>Product List</h2>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Category</th>
+            <th>Name</th>
+            <th>Cost</th>
+            <th>Selling</th>
+            <th>Quantity</th>
+            <th>Reorder Level</th>
+            <th>Status</th>
+            <th>Action</th>
+            <th>Barcode</th>
+        </tr>
+
+        <% products.forEach(function(product) { %>
+            <tr>
+                <td><%= product.id %></td>
+                <td><%= product.category_name %></td>
+                <td><%= product.name %></td>
+                <td><%= product.cost_price %></td>
+                <td><%= product.selling_price %></td>
+                <td><%= product.quantity %></td>
+                <td><%= product.reorder_level %></td>
+                <td><%= product.status %></td>
+                <td>
+                    <a href="/products/edit/<%= product.id %>">Edit</a>
+                    <a href="/products/delete/<%= product.id %>">Delete</a>
+                </td>
+                <td><%= product.barcode %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Director Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <h2>CSRMS</h2>
+
+        <a href="/director-dashboard">Dashboard</a>
+        <a href="/director-report">Director Report</a>
+        <a href="/sales-report">Sales Report</a>
+        <a href="/top-selling-categories">Top Selling Categories</a>
+        <a href="/logout">Logout</a>
+      </aside>
+
+      <main class="main-content">
+        <div class="topbar">
+          <h1>Director Dashboard</h1>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="stat-box">
+            <h3>Total Sales</h3>
+            <p><%= totalSales %></p>
+          </div>
+
+          <div class="stat-box">
+            <h3>Inventory Value</h3>
+            <p><%= inventoryValue %></p>
+          </div>
+
+          <div class="stat-box">
+            <h3>Procurement Value</h3>
+            <p><%= procurementValue %></p>
+          </div>
+
+          <div class="stat-box">
+            <h3>Total Products</h3>
+            <p><%= totalProducts %></p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

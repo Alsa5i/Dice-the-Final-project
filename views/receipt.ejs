@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Receipt</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>CSRMS Receipt</h1>
+
+    <p><b>Receipt No:</b> <%= sale.id %></p>
+    <p><b>Date:</b> <%= sale.date %></p>
+    <p><b>Product:</b> <%= sale.productName %></p>
+    <p><b>Quantity:</b> <%= sale.quantitySold %></p>
+    <p><b>Unit Price:</b> <%= sale.unitPrice %></p>
+    <p><b>Total:</b> <%= sale.totalAmount %></p>
+
+    <br>
+
+    <button onclick="window.print()">Print Receipt</button>
+    <br><br>
+    <a href="/receipt/pdf/<%= sale.id %>">Download PDF Receipt</a>
+    <br><br>
+
+    <a href="/sales">Make Another Sale</a>
+
+</body>
+</html>

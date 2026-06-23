@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Procurements</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="page-title">
+    <h1>Procurement Management</h1>
+</div>
+
+
+    <form action="/procurements" method="POST">
+        <label>Product</label>
+        <select name="productId">
+            <% products.forEach(function(product) { %>
+                <option value="<%= product.id %>">
+                    <%= product.name %>
+                </option>
+            <% }) %>
+        </select>
+
+        <br><br>
+
+        <label>Supplier Name</label>
+        <input type="text" name="supplierName">
+
+        <br><br>
+
+        <label>Quantity Received</label>
+        <input type="number" name="quantityReceived">
+
+        <br><br>
+
+        <label>Cost Price</label>
+        <input type="number" name="costPrice">
+
+        <br><br>
+
+        <label>Branch</label>
+        <input type="text" name="branch" value="Crown Stores Main Branch">
+
+        <br><br>
+        <button type="submit">Save Procurement</button>
+    </form>
+
+</body>
+</html>

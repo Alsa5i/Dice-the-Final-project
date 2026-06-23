@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Selling Categories</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Top Selling Categories</h1>
+    <a href="/top-selling-categories/pdf">Download PDF Top Selling Categories</a>
+
+<br><br>
+
+    <table border="1">
+        <tr>
+            <th>Category</th>
+            <th>Total Quantity Sold</th>
+            <th>Total Revenue</th>
+        </tr>
+
+        <% categories.forEach(function(category) { %>
+            <tr>
+                <td><%= category.category_name %></td>
+                <td><%= category.total_quantity %></td>
+                <td><%= category.total_revenue %></td>
+            </tr>
+        <% }) %>
+    </table>
+
+</body>
+</html>

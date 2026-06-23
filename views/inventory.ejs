@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <h1>Inventory Management</h1>
+    <h2>Out of Stock Alerts</h2>
+
+<% if(outOfStockProducts.length === 0) { %>
+    <p>No out-of-stock products.</p>
+<% } else { %>
+    <table border="1">
+        <tr>
+            <th>Product</th>
+            <th>Current Stock</th>
+        </tr>
+
+        <% outOfStockProducts.forEach(function(product) { %>
+            <tr>
+                <td><%= product.name %></td>
+                <td><%= product.quantity %></td>
+            </tr>
+        <% }) %>
+    </table>
+<% } %>
+
+<hr>
+
+    <h2>Low Stock Alerts</h2>
+
+    <% if(lowStockProducts.length === 0) { %>
+        <p>No low stock products.</p>
+    <% } else { %>
+
+        <table border="1">
+            <tr>
+                <th>Product</th>
+                <th>Current Stock</th>
+                <th>Reorder Level</th>
+            </tr>
+
+            <% lowStockProducts.forEach(function(product) { %>
+                <tr>
+                    <td><%= product.name %></td>
+                    <td><%= product.quantity %></td>
+                    <td><%= product.reorder_level %></td>
+                </tr>
+            <% }) %>
+
+        </table>
+
+    <% } %>
+
+    <hr>
+
+    <h2>All Products</h2>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Stock</th>
+            <th>Reorder Level</th>
+        </tr>
+
+        <% products.forEach(function(product) { %>
+            <tr>
+                <td><%= product.name %></td>
+                <td><%= product.quantity %></td>
+                <td><%= product.reorder_level %></td>
+            </tr>
+        <% }) %>
+
+    </table>
+
+</body>
+</html>
